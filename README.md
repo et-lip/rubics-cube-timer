@@ -3,4 +3,4 @@
 
 
 # 下載須知
-下載請按上方的 'cube_timer.exe' 即可下載，本專案使用 Gemini AI 協助製作。
+下載請按上方的 `cube_timer.exe` 即可下載，本專案使用 Gemini AI 協助製作。
